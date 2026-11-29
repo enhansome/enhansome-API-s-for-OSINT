@@ -310,7 +310,7 @@
             "open_issues": 44,
             "owner": "sigma67",
             "repo": "ytmusicapi",
-            "stars": 3149,
+            "stars": 3153,
             "topics": [
               "youtube",
               "youtube-api",
@@ -337,7 +337,7 @@
             "open_issues": 40,
             "owner": "KartikTalwar",
             "repo": "Duolingo",
-            "stars": 910,
+            "stars": 911,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:07.659Z"
@@ -409,7 +409,7 @@
             "open_issues": 130,
             "owner": "discordjs",
             "repo": "discord.js",
-            "stars": 26837,
+            "stars": 26840,
             "topics": [
               "bot",
               "discord",
@@ -723,11 +723,11 @@
             "id": 45195614,
             "language": "C#",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-28T16:45:49Z",
-            "open_issues": 223,
+            "last_commit": "2026-11-29T18:23:12Z",
+            "open_issues": 222,
             "owner": "Jackett",
             "repo": "Jackett",
-            "stars": 16424,
+            "stars": 16431,
             "topics": [
               "api",
               "couchpotato",
@@ -866,7 +866,7 @@
             "open_issues": 46,
             "owner": "streaak",
             "repo": "keyhacks",
-            "stars": 6399,
+            "stars": 6401,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:07.659Z"
@@ -918,11 +918,11 @@
                 "id": 54346799,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T19:07:13Z",
-                "open_issues": 3054,
+                "last_commit": "2026-11-29T16:12:05Z",
+                "open_issues": 3048,
                 "owner": "public-apis",
                 "repo": "public-apis",
-                "stars": 501895,
+                "stars": 502077,
                 "topics": [
                   "api",
                   "apis",
@@ -985,7 +985,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:53:19.826Z",
+    "last_updated": "2026-11-29T19:12:16.624Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of API's for gathering information about phone numbers, addresses, domains etc",
@@ -993,11 +993,11 @@
       "id": 422519786,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-21T07:44:04Z",
-      "open_issues": 14,
+      "last_commit": "2026-11-29T10:13:11Z",
+      "open_issues": 5,
       "owner": "cipher387",
       "repo": "API-s-for-OSINT",
-      "stars": 2675,
+      "stars": 2676,
       "topics": [
         "api",
         "api-rest",
@@ -1008,7 +1008,7 @@
         "osint"
       ]
     },
-    "original_repository_sha": "fae867b621771311c76b126c91a8179c74cb6f0d",
+    "original_repository_sha": "ec235eea3f5b8e74b69c34c4445fb5c566795782",
     "enhanced_repository": "enhansome/enhansome-API-s-for-OSINT",
     "enhanced_repository_description": null,
     "title": "Awesome API s for OSINT with stars"
