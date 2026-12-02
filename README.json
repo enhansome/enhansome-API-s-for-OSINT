@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "netlas-io",
             "repo": "netlas-cookbook",
-            "stars": 910,
+            "stars": 911,
             "topics": [
               "awesome",
               "awesome-list",
@@ -211,7 +211,7 @@
             "open_issues": 8,
             "owner": "kitUIN",
             "repo": "PicImageSearch",
-            "stars": 743,
+            "stars": 742,
             "topics": [
               "ascii2d",
               "baidu",
@@ -250,7 +250,7 @@
             "open_issues": 149,
             "owner": "davidteather",
             "repo": "TikTok-Api",
-            "stars": 6773,
+            "stars": 6775,
             "topics": [
               "api",
               "download-tiktoks",
@@ -306,11 +306,11 @@
             "id": 241472873,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-25T08:01:20Z",
+            "last_commit": "2026-12-01T20:49:26Z",
             "open_issues": 44,
             "owner": "sigma67",
             "repo": "ytmusicapi",
-            "stars": 3153,
+            "stars": 3157,
             "topics": [
               "youtube",
               "youtube-api",
@@ -385,7 +385,7 @@
             "open_issues": 160,
             "owner": "ping",
             "repo": "instagram_private_api",
-            "stars": 3329,
+            "stars": 3331,
             "topics": [
               "instagram",
               "instagram-api"
@@ -406,10 +406,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-30T19:02:40Z",
-            "open_issues": 132,
+            "open_issues": 134,
             "owner": "discordjs",
             "repo": "discord.js",
-            "stars": 26836,
+            "stars": 26841,
             "topics": [
               "bot",
               "discord",
@@ -723,11 +723,11 @@
             "id": 45195614,
             "language": "C#",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-30T20:59:18Z",
-            "open_issues": 219,
+            "last_commit": "2026-12-02T05:47:05Z",
+            "open_issues": 223,
             "owner": "Jackett",
             "repo": "Jackett",
-            "stars": 16464,
+            "stars": 16477,
             "topics": [
               "api",
               "couchpotato",
@@ -827,7 +827,7 @@
             "language": "Nim",
             "license": "MIT",
             "last_commit": "2024-01-29T20:06:08Z",
-            "open_issues": 9,
+            "open_issues": 8,
             "owner": "sergiotapia",
             "repo": "torrentinim",
             "stars": 828,
@@ -866,7 +866,7 @@
             "open_issues": 46,
             "owner": "streaak",
             "repo": "keyhacks",
-            "stars": 6403,
+            "stars": 6404,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:07.659Z"
@@ -919,10 +919,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-30T03:49:51Z",
-                "open_issues": 3061,
+                "open_issues": 3121,
                 "owner": "public-apis",
                 "repo": "public-apis",
-                "stars": 502278,
+                "stars": 502518,
                 "topics": [
                   "api",
                   "apis",
@@ -968,7 +968,7 @@
             "open_issues": 0,
             "owner": "netlas-io",
             "repo": "netlas-cookbook",
-            "stars": 910,
+            "stars": 911,
             "topics": [
               "awesome",
               "awesome-list",
@@ -985,7 +985,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T00:01:59.974Z",
+    "last_updated": "2026-12-02T08:55:12.985Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of API's for gathering information about phone numbers, addresses, domains etc",
@@ -997,7 +997,7 @@
       "open_issues": 11,
       "owner": "cipher387",
       "repo": "API-s-for-OSINT",
-      "stars": 2676,
+      "stars": 2677,
       "topics": [
         "api",
         "api-rest",
